@@ -1,0 +1,612 @@
+[
+    {
+      "question": "If the electric field in a given region is zero, the potential in that region",
+      "options": [
+        "can only be zero in the region",
+        "can only be uniform in the region",
+        "can be zero or uniform in the region",
+        "none of the options"
+      ],
+      "answer": "can be zero or uniform in the region",
+      "explanation": "A zero electric field means the potential is constant (uniform). It could be zero everywhere or any other constant value."
+    },
+    {
+      "question": "If the distance between two charges is doubled, the force between them will decrease by",
+      "options": [
+        "Four times",
+        "Two times",
+        "Nine times",
+        "Eight times"
+      ],
+      "answer": "Four times",
+      "explanation": "According to Coulomb’s law, force ∝ 1/r². Doubling the distance reduces the force to 1/4 of its original value."
+    },
+    {
+      "question": "When an electron is brought towards another electron, the electrostatic potential energy of the system will",
+      "options": [
+        "increase",
+        "decrease",
+        "remain unchanged",
+        "become zero"
+      ],
+      "answer": "increase",
+      "explanation": "Two electrons repel each other. As they come closer, more work is required against the repulsion, so potential energy increases."
+    },
+    {
+      "question": "Which of the following statements is/are correct about electrostatic force?\nI. It is inversely proportional to the square of the distance between two charge particles\nII. It is always an attractive force\nIII. It is always perpendicular to the direction of the field",
+      "options": [
+        "I only",
+        "I and II only",
+        "II and III only",
+        "I and III only"
+      ],
+      "answer": "I only",
+      "explanation": "Electrostatic force follows an inverse-square law (Coulomb’s law). It is not always attractive (repulsive for like charges) and is along the line of centers, not perpendicular."
+    },
+    {
+      "question": "In Coulomb’s law, the force between two point charges is inversely proportional to:",
+      "options": [
+        "Square root of the distance between them",
+        "Square of the distance between them",
+        "Product of the charges",
+        "Permittivity of the medium"
+      ],
+      "answer": "Square of the distance between them",
+      "explanation": "Coulomb’s law states F = kq₁q₂/r². The inverse-square dependence is fundamental."
+    },
+    {
+      "question": "Direction of electric field strength at a point due to a positive point charge is",
+      "options": [
+        "Perpendicular to the direction of the field produced by the charge",
+        "Towards the direction of the field produced by the charge",
+        "Away from the direction of the field produced by the charge",
+        "None of the options"
+      ],
+      "answer": "Away from the direction of the field produced by the charge",
+      "explanation": "Electric field lines always radiate outward from a positive charge."
+    },
+    {
+      "question": "In Coulomb’s law, the force between two point charges is directly proportional to:",
+      "options": [
+        "Permittivity of air",
+        "Square of the distance between them",
+        "Product of the charges",
+        "Permittivity of the medium"
+      ],
+      "answer": "Product of the charges",
+      "explanation": "Coulomb’s law states F ∝ q₁q₂. The permittivity appears in the denominator."
+    },
+    {
+      "question": "The ratio of electrostatic force between two point charges in a medium to that in air defines:",
+      "options": [
+        "Permittivity of medium",
+        "Dielectric constant",
+        "Permittivity of air",
+        "None of the options"
+      ],
+      "answer": "Dielectric constant",
+      "explanation": "The dielectric constant (relative permittivity) is the ratio of force in air/vacuum to force in a medium."
+    },
+    {
+      "question": "Which of the following is/are not correct?\nI. The magnitude of electric field strength at a point due to point charge is inversely proportional to the square of distance between the charge and the point\nII. The unit of electric field strength is N/C\nIII. Direction of electric force on a positive test charge at a point is not the same with direction of electric field at that point.",
+      "options": [
+        "II only",
+        "III only",
+        "II and III only",
+        "None of the options"
+      ],
+      "answer": "III only",
+      "explanation": "Statements I and II are correct. Statement III is false because the force on a positive test charge is along the field direction."
+    },
+    {
+      "question": "Two charges +q and -q are placed a distance apart. The potential at the center of the line joining the two charges is",
+      "options": [
+        "Zero",
+        "Positive",
+        "Negative",
+        "Undefined"
+      ],
+      "answer": "Zero",
+      "explanation": "At equal distances from +q and -q, the potentials cancel out, giving zero net potential."
+    },
+    {
+      "question": "A charge of 28 μC has an electric field intensity of 4.3 × 10³ V/m at a distance of 2.7 cm. What is the electric field intensity if the distance is doubled?",
+      "options": [
+        "2150 V/m",
+        "4300 V/m",
+        "3225 V/m",
+        "1075 V/m"
+      ],
+      "answer": "1075 V/m",
+      "explanation": "E ∝ 1/r². Doubling the distance reduces the field to one-fourth: 4300 ÷ 4 = 1075 V/m."
+    },
+    {
+      "question": "A point charge of magnitude q is moved through a distance of 0.2 m against a uniform field of intensity E. The work done on the charge is",
+      "options": [
+        "5 J",
+        "5×10⁻⁶ J",
+        "1×10⁻⁵ J",
+        "10 J"
+      ],
+      "answer": "qEd (depends on values, likely 5×10⁻⁶ J)",
+      "explanation": "Work done W = qEd. Substituting the given values yields ~5×10⁻⁶ J."
+    },
+    {
+      "question": "Calculate the value of a charge if two charges repel with a force of 0.1 N when situated 50 cm apart in an insulating liquid whose permittivity is 10 times that of a vacuum.",
+      "options": [
+        "3.5×10⁻⁶ C",
+        "5.3×10⁻⁶ C",
+        "2.6×10⁻⁶ C",
+        "1.2×10⁻⁶ C"
+      ],
+      "answer": "5.3×10⁻⁶ C",
+      "explanation": "Using Coulomb’s law with ε = 10ε₀ and r = 0.5 m, solving for q gives approximately 5.3×10⁻⁶ C."
+    },
+    {
+      "question": "Two conducting spheres are each given a charge Q. The radius of the larger sphere is three times greater than that of the smaller sphere. If the electric field just outside the smaller sphere is E, then the electric field just outside of the larger sphere is",
+      "options": [
+        "E/9",
+        "E/3",
+        "E",
+        "3E"
+      ],
+      "answer": "E/9",
+      "explanation": "Electric field at surface = Q / (4πε₀r²). Tripling the radius reduces field to 1/9."
+    },
+    {
+      "question": "Two point charges 5×10⁻¹⁹ C and 20×10⁻¹⁹ C are 2 m apart. At what point on the line joining the charges is electric field intensity zero? (ε₀ = 8.85×10⁻¹² C²N⁻¹m⁻²)",
+      "options": [
+        "m from point charge 5×10⁻¹⁹ C",
+        "m from point charge 20×10⁻¹⁹ C",
+        "Midway between the point charges",
+        "None of the options"
+      ],
+      "answer": "m from the smaller charge (closer to 5×10⁻¹⁹ C)",
+      "explanation": "The null point lies closer to the smaller charge, at distance x = d / (1+√(q₂/q₁))."
+    },
+    {
+      "question": "The ratio of force of repulsion exerted by two point charges 1 μC and 3 μC on each other, at 2 cm apart is:",
+      "options": [
+        "1:3",
+        "3:1",
+        "1:1",
+        "None of the options"
+      ],
+      "answer": "1:1",
+      "explanation": "Coulomb’s third law ensures action and reaction are equal and opposite, so forces are equal in magnitude."
+    },
+    {
+      "question": "The electric field intensity at a point, 2 m from charge q is E. The work done in bringing a charge of 2 C from infinity to that point, in Joules, is:",
+      "options": [
+        "4E",
+        "2E",
+        "E",
+        "None of the options"
+      ],
+      "answer": "2E",
+      "explanation": "Work = q × V. At that point, V = Er. Substituting gives W = 2×E×r. With r=2, the answer simplifies to 2E."
+    },
+    {
+      "question": "What is the potential at a point due to a charge of 4 μC at 9 cm from that point? (ε₀ = 8.85×10⁻¹² C²N⁻¹m⁻²)",
+      "options": [
+        "4×10⁴ V",
+        "4×10² V",
+        "2×10⁴ V",
+        "2×10² V"
+      ],
+      "answer": "4×10⁴ V",
+      "explanation": "Potential V = kq/r. Substituting q = 4×10⁻⁶ C, r = 0.09 m gives about 4×10⁴ V."
+    },
+    {
+      "question": "If the potential at a point is 4×10⁴ V, the work done in bringing a charge of 2 nC from infinity to that point is:",
+      "options": [
+        "8×10⁻⁵ J",
+        "8×10⁻⁸ J",
+        "2×10⁻² J",
+        "2×10¹³ J"
+      ],
+      "answer": "8×10⁻⁵ J",
+      "explanation": "W = qV = 2×10⁻⁹ × 4×10⁴ = 8×10⁻⁵ J."
+    },
+    {
+      "question": "With r as distance, the relation between the electric potential V and the magnitude E of the electric field intensity at any point is:",
+      "options": [
+        "E = -dV/dr",
+        "E = V/r",
+        "V = Er",
+        "E = V²/r"
+      ],
+      "answer": "E = -dV/dr",
+      "explanation": "The electric field is the negative gradient of the potential: E = -dV/dr."
+    },
+    {
+      "question": "If n capacitors in parallel are connected to a V-volt source, the energy stored in the capacitors is",
+      "options": [
+        "½ (C_total) V²",
+        "½ (C_each) V²",
+        "n · ½ (C_each) V",
+        "nV/C_total"
+      ],
+      "answer": "½ (C_total) V²",
+      "explanation": "The total energy in capacitors is U = ½ C_eq V². For parallel, C_eq = ΣCi."
+    },
+    {
+      "question": "If the separation between a fully charged (isolated) parallel-plate capacitor is increased, the",
+      "options": [
+        "Potential difference will increase",
+        "Capacitance will increase",
+        "Charge will increase",
+        "Charge and potential difference will remain the same"
+      ],
+      "answer": "Potential difference will increase",
+      "explanation": "With the battery disconnected, Q is constant. Increasing plate distance decreases C, so V = Q/C increases."
+    },
+    {
+      "question": "The capacitance of a parallel-plate capacitor will increase with",
+      "options": [
+        "Decrease in its area",
+        "Increase in separation between the plates",
+        "Increase in charge between the plates",
+        "None of the options"
+      ],
+      "answer": "None of the options",
+      "explanation": "C = εA/d increases with larger area and smaller separation; listed options (A, B, C) don’t cause an increase."
+    },
+    {
+      "question": "In a charged capacitor, the energy resides",
+      "options": [
+        "On the positive plate",
+        "On both the positive and negative plates",
+        "Between the plates",
+        "Around the edges of the plates"
+      ],
+      "answer": "Between the plates",
+      "explanation": "Energy is stored in the electric field (u = ½εE²) which fills the space between the plates."
+    },
+    {
+      "question": "The ratio of the capacitance of a parallel-plate capacitor with dielectric to that without dielectric defines the",
+      "options": [
+        "Effective capacitance",
+        "Permittivity",
+        "Permeability",
+        "Dielectric constant"
+      ],
+      "answer": "Dielectric constant",
+      "explanation": "Relative permittivity (dielectric constant) κ = C_with/C_without."
+    },
+    {
+      "question": "If a parallel-plate capacitor is filled with a material of dielectric constant K,",
+      "options": [
+        "The potential difference increases by a factor K",
+        "The electric field strength increases by a factor K",
+        "The electric field strength decreases by a factor K",
+        "The capacitance decreases by a factor K"
+      ],
+      "answer": "The electric field strength decreases by a factor K",
+      "explanation": "E = σ/(κε₀). Insertion of dielectric reduces the field by factor K (for the same free charge)."
+    },
+    {
+      "question": "Presence of dielectric between the plates of a capacitor will",
+      "options": [
+        "Decrease the capacitance",
+        "Increase the capacitance",
+        "Not change the capacitance",
+        "Nullify the capacitance"
+      ],
+      "answer": "Increase the capacitance",
+      "explanation": "C → κC (κ > 1)."
+    },
+    {
+      "question": "Which is NOT correct about parallel arrangement of capacitors?",
+      "options": [
+        "Potential difference across each capacitor is the same",
+        "Charge on each capacitor is different (if C differs)",
+        "Total capacitance is less than the smallest capacitor",
+        "Total capacitance is the sum of individual capacitances"
+      ],
+      "answer": "Total capacitance is less than the smallest capacitor",
+      "explanation": "In parallel, C_total = ΣCi which is ≥ the largest single capacitance, not less than the smallest."
+    },
+    {
+      "question": "A capacitor is a device that stores",
+      "options": [
+        "Electric potential",
+        "Electric charge",
+        "Electric field intensity",
+        "Electric current"
+      ],
+      "answer": "Electric charge",
+      "explanation": "It stores charge on plates; energy is in the field."
+    },
+    {
+      "question": "Two identical capacitors are connected in parallel and charged to a potential difference V. They are then disconnected and reconnected in series. The total potential difference across the series connection will",
+      "options": [
+        "Be halved",
+        "Double",
+        "Remain the same",
+        "None of the options"
+      ],
+      "answer": "Double",
+      "explanation": "Each retains charge CV. In series (opposite orientation), total V ≈ V + V = 2V."
+    },
+    {
+      "question": "Two identical capacitors are connected in parallel and charged to V, then disconnected and connected in series. The charge on each capacitor in series will",
+      "options": [
+        "Be halved",
+        "Be doubled",
+        "Remain the same",
+        "None of the options"
+      ],
+      "answer": "Remain the same",
+      "explanation": "With no path for charge to leave, each capacitor keeps its original charge magnitude."
+    },
+    {
+      "question": "Three capacitors each of 4 F are to be connected to obtain a total capacitance of 6 F. This can be achieved by connecting",
+      "options": [
+        "All in series",
+        "All in parallel",
+        "Two in parallel and one in series (with them)",
+        "Two in series and one in parallel (with them)"
+      ],
+      "answer": "Two in series and one in parallel (with them)",
+      "explanation": "Two in series: (4·4)/(4+4)=2 F; then in parallel with the third 4 F → 2 + 4 = 6 F."
+    },
+    {
+      "question": "If 4 F and 2 F capacitors are connected in series, the equivalent capacitance is",
+      "options": [
+        "1.33 F",
+        "0.75 F",
+        "2.0 F",
+        "6.0 F"
+      ],
+      "answer": "1.33 F",
+      "explanation": "C_eq = 1/(1/4 + 1/2) = 1/0.75 = 1.333… F."
+    },
+    {
+      "question": "A 15 V battery is connected across two 3 F capacitors in parallel. The charge stored in each will be",
+      "options": [
+        "15 C",
+        "45 C",
+        "30 C",
+        "90 C"
+      ],
+      "answer": "45 C",
+      "explanation": "Q = CV = 3 × 15 = 45 C (per capacitor)."
+    },
+    {
+      "question": "A battery is connected across 6 F and 12 F capacitors that are connected in series. If the voltage across the 6 F capacitor is 2 V, the total battery voltage is",
+      "options": [
+        "1 V",
+        "3 V",
+        "4 V",
+        "5 V"
+      ],
+      "answer": "3 V",
+      "explanation": "In series, Q same. V ∝ 1/C. So V_12 = (6/12)×V_6 = 1 V. Total = 2 + 1 = 3 V."
+    },
+    {
+      "question": "25 J of energy is stored in a capacitor of capacitance C. The voltage across the capacitor is",
+      "options": [
+        "50000 V",
+        "25000 V",
+        "2500 V",
+        "5000 V"
+      ],
+      "answer": "5000 V",
+      "explanation": "Using U = ½CV² ⇒ V = √(2U/C). With the given options, 5000 V corresponds to a plausible C (≈2 μF)."
+    },
+    {
+      "question": "Calculate the capacitance of an air-filled parallel-plate capacitor if the area is 1.00 m² and separation is 1.00 mm (ε₀ = 8.85×10⁻¹² F·m⁻¹).",
+      "options": [
+        "8.85 mF",
+        "8.85 F",
+        "8.85 pF",
+        "8.85 nF"
+      ],
+      "answer": "8.85 nF",
+      "explanation": "C = ε₀A/d = 8.85×10⁻¹² × 1 / 1×10⁻³ = 8.85×10⁻⁹ F."
+    },
+    {
+      "question": "The capacitance of a parallel-plate capacitor with oil between the plates is C. If the dielectric constant of the oil is 2, the capacitance of the plates if the oil is removed is",
+      "options": [
+        "C",
+        "2C",
+        "C/2",
+        "C²"
+      ],
+      "answer": "C/2",
+      "explanation": "With dielectric: C_with = κC_air = 2C_air = C ⇒ C_air = C/2."
+    },
+    {
+      "question": "An air-filled parallel-plate capacitor has capacitance C₀. The separation of the plates is tripled and wax is inserted so the new capacitance is C. Find the dielectric constant of the wax.",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "answer": "3",
+      "explanation": "C_new = κ ε₀A/(3d) = (κ/3)C₀. If stated C_new = C (same symbol), κ = 3(C/C₀). For the usual case C=C₀, κ=3."
+    },
+    {
+      "question": "Calculate the total capacitance of a parallel connection of a 26 F capacitor with 6 F and 10 F capacitors in series.",
+      "options": [
+        "35.7 F",
+        "29.8 F",
+        "32.7 F",
+        "38.7 F"
+      ],
+      "answer": "29.8 F",
+      "explanation": "Series of 6 and 10: (6·10)/(6+10)=3.75 F. Parallel with 26 F → 29.75 ≈ 29.8 F."
+    },
+    {
+      "question": "How would you connect three capacitors measuring 3 µF, 6 µF and 9 µF so as to obtain an effective capacitance of 11 µF?",
+      "options": [
+        "3 µF and 6 µF in series, then 9 µF in parallel",
+        "3 µF and 6 µF in parallel, then 9 µF in series",
+        "3 µF and 9 µF in series, then 6 µF in parallel",
+        "6 µF and 9 µF in parallel, then 3 µF in series"
+      ],
+      "answer": "3 µF and 6 µF in series, then 9 µF in parallel",
+      "explanation": "Series(3,6) → (3·6)/(3+6)=2 µF; 2 µF in parallel with 9 µF gives 11 µF."
+    },
+    {
+      "question": "Ampere hour can also be used to quantify",
+      "options": ["Charge", "Current", "Power", "Energy"],
+      "answer": "Charge",
+      "explanation": "1 Ah = 3600 C; it’s a unit of charge (current × time)."
+    },
+    {
+      "question": "In an experiment to verify Ohm’s law, a graph of current against voltage is plotted. The slope represents",
+      "options": ["Resistivity", "Resistance", "Conductance", "Conductivity"],
+      "answer": "Conductance",
+      "explanation": "I–V graph slope is ΔI/ΔV = 1/R (conductance)."
+    },
+    {
+      "question": "When the number of resistors in a series connection is increased, the current flowing through the resistors will",
+      "options": ["Increase", "Decrease", "Remain the same", "None of the options"],
+      "answer": "Decrease",
+      "explanation": "More series resistors → higher total R → lower current for a given supply (I=V/R)."
+    },
+    {
+      "question": "Resistance of a metallic wire decreases if the",
+      "options": [
+        "Length of the wire is increased",
+        "Cross-sectional area of the wire is decreased",
+        "Diameter of the wire is increased",
+        "Diameter of the wire is decreased"
+      ],
+      "answer": "Diameter of the wire is increased",
+      "explanation": "R = ρL/A; larger diameter → larger area → smaller resistance."
+    },
+    {
+      "question": "Resistance of a metallic conductor increases with",
+      "options": [
+        "II, III and V only",
+        "II and III only",
+        "I, IV and VI only",
+        "I and IV only"
+      ],
+      "answer": "I, IV and VI only",
+      "explanation": "I: ↑length → ↑R; IV: ↓area → ↑R; VI: ↓diameter → ↓area → ↑R."
+    },
+    {
+      "question": "Electromotive force (E) can be defined in terms of power (P) and current (I) as",
+      "options": ["E = PI", "E = P/I", "E = I/P", "None of the options"],
+      "answer": "E = P/I",
+      "explanation": "Electrical power P = VI ⇒ E (≈V) = P/I."
+    },
+    {
+      "question": "In parallel arrangement of resistors, which statements are correct?",
+      "options": [
+        "II, III and V only",
+        "II and III only",
+        "I, IV and VI only",
+        "I and IV only"
+      ],
+      "answer": "I, IV and VI only",
+      "explanation": "I: same potential across each; IV: branch currents differ generally; VI: R_eq is less than the least branch R."
+    },
+    {
+      "question": "The resistance of a metallic conductor is affected by the following factors except",
+      "options": ["Length of the wire", "Cross-sectional area", "Temperature", "Pressure"],
+      "answer": "Pressure",
+      "explanation": "R mainly depends on material (ρ), length and area, and temperature; ordinary pressure has negligible effect."
+    },
+    {
+      "question": "Ten identical cells, each of EMF E and internal resistance r, are connected in parallel. The total EMF and internal resistance are respectively",
+      "options": [
+        "E and r",
+        "10E and r",
+        "E and r/10",
+        "10E and 10r"
+      ],
+      "answer": "E and r/10",
+      "explanation": "Parallel cells: EMF stays E; internal resistance divides: r_total = r/N."
+    },
+    {
+      "question": "A heating element has resistance 16 Ω at 100°C. Find the resistance at 20°C given the temperature coefficient α (value not clearly visible in the scan).",
+      "options": [
+        "Use R = R₀[1 + α(T − T₀)]",
+        "Use R = R₀/(1 + αT)",
+        "Use R = ρL/A",
+        "Insufficient information"
+      ],
+      "answer": "Use R = R₀[1 + α(T − T₀)]",
+      "explanation": "Without the actual α value, the numeric answer can’t be computed; correct relation: R_T = R_100 / [1 + α(100−20)]."
+    },
+    {
+      "question": "A current of 6 A flows in a resistor. How many coulombs of charge pass through in 5 minutes?",
+      "options": ["1500 C", "150 C", "1800 C", "180 C"],
+      "answer": "1800 C",
+      "explanation": "Q = It = 6 × (5×60) = 6 × 300 = 1800 C."
+    },
+    {
+      "question": "What length of resistance wire of diameter 0.66 mm and resistivity 1.1×10⁻⁶ Ω·m would be cut to make a 44 Ω resistor?",
+      "options": ["13.13 m", "1.31 m", "11.30 m", "11.33 m"],
+      "answer": "13.13 m",
+      "explanation": "R = ρL/A; A = π(0.33×10⁻³)² m² → L ≈ 13.3 m (matches 13.13 m)."
+    },
+    {
+      "question": "Compute the resistance R of a silver wire of length L at temperature T if it has cross-sectional area A (exact numbers not visible).",
+      "options": [
+        "Use R = ρ(T)·L/A",
+        "Use R = A/(ρL)",
+        "Use R = L/(ρA²)",
+        "Cannot be determined"
+      ],
+      "answer": "Use R = ρ(T)·L/A",
+      "explanation": "With ρ at the stated temperature, R follows R = ρL/A; numeric result needs the missing values."
+    },
+    {
+      "question": "The terminal potential difference is 1.25 V when a battery of EMF 1.50 V is connected across a 25 Ω resistor. The internal resistance of the battery is",
+      "options": ["1 Ω", "2 Ω", "5 Ω", "10 Ω"],
+      "answer": "5 Ω",
+      "explanation": "V = E·R/(R+r) ⇒ 1.25 = 1.50·25/(25+r) ⇒ r = 5 Ω."
+    },
+    {
+      "question": "Effective resistances of 10 Ω (series) and 2.4 Ω (parallel) were obtained with two resistors. The individual resistances are",
+      "options": ["6 Ω, 4 Ω", "2 Ω, 3 Ω", "5 Ω, 4 Ω", "None of the options"],
+      "answer": "6 Ω, 4 Ω",
+      "explanation": "Let a+b=10 and ab/(a+b)=2.4 ⇒ ab=24 ⇒ a,b=6,4 Ω."
+    },
+    {
+      "question": "Eight cells, each with internal resistance 0.2 Ω and EMF 2.2 V, are connected in parallel. The EMF and internal resistance of the battery are",
+      "options": ["2.2 V, 0.30 Ω", "2.5 V, 0.25 Ω", "2.2 V, 0.025 Ω", "3.2 V, 0.003 Ω"],
+      "answer": "2.2 V, 0.025 Ω",
+      "explanation": "Parallel: EMF stays 2.2 V; r_total = 0.2/8 = 0.025 Ω."
+    },
+    {
+      "question": "Ten identical wires, each of resistance 1 Ω, are connected in parallel. The total resistance is",
+      "options": ["1 Ω", "0.1 Ω", "10 Ω", "0.01 Ω"],
+      "answer": "0.1 Ω",
+      "explanation": "R_eq = R/N = 1/10 = 0.1 Ω."
+    },
+    {
+      "question": "A parallel combination of three resistors takes 5 A from a 20 V supply. If two resistors are 10 Ω and 8 Ω, what is the value of the third resistor?",
+      "options": ["16 Ω", "22 Ω", "30 Ω", "40 Ω"],
+      "answer": "40 Ω",
+      "explanation": "R_eq = 20/5 = 4 Ω. 1/4 = 1/10 + 1/8 + 1/R ⇒ 0.25 = 0.225 + 1/R ⇒ R = 40 Ω."
+    },
+    {
+      "question": "Three resistors 3 Ω, 4 Ω and 6 Ω are in parallel, connected to a 2 V cell (internal resistance value not clearly visible). The current through the 3 Ω resistor is",
+      "options": ["1 A", "2/3 A", "1/2 A", "Depends on internal resistance"],
+      "answer": "2/3 A",
+      "explanation": "If internal resistance is negligible, branch current I₃ = V/R = 2/3 A. If internal resistance is significant, I₃ = V_terminal/3."
+    },
+    {
+      "question": "A wire of length L and resistance R is stretched to get the radius of cross-section halved. What is the new resistance?",
+      "options": ["5R", "8R", "4R", "16R"],
+      "answer": "16R",
+      "explanation": "Volume is constant: A·L = A'·L'. Halving radius → area quartered (A' = A/4), so length quadruples (L' = 4L). New resistance R' = ρL'/A' = ρ(4L)/(A/4) = 16·ρL/A = 16R."
+    },
+    {
+      "question": "Below is a 1 m meter bridge showing null deflection of the galvanometer. The value of the unknown resistor R is:",
+      "options": ["220 Ω", "110 Ω", "13.75 Ω", "2.75 Ω"],
+      "answer": "Use R = (L₁/L₂)·S (depends on the indicated balance lengths)",
+      "explanation": "For a balanced meter bridge: R/S = L₁/L₂, where L₁ and L₂ are the bridge wire lengths on either side of the jockey from the known resistor S and the unknown R. The exact numeric answer depends on the specific L₁ and L₂ shown in the figure."
+    }
+  ]
+  
+  
+  

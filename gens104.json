@@ -1,0 +1,106 @@
+[
+  {
+    "question": "History is derived from the Greek word 'historia' which means",
+    "options": [
+      "Observation",
+      "Facts",
+      "Inquiry",
+      "Truth"
+    ],
+    "answer": "Inquiry",
+    "explanation": "'Historia' is derived from Greek and means 'inquiry' or 'investigation'."
+  },
+  {
+    "question": "History as a process is written with the small letter 'h' while history as a study with capital letter 'H'.",
+    "options": [
+      "TRUE",
+      "FALSE"
+    ],
+    "answer": "TRUE",
+    "explanation": "Lowercase 'h' refers to history as events/process, while 'History' refers to the academic study."
+  },
+  {
+    "question": "History as a process deals with the concrete historical reality that is dependent on man's will, control or influence.",
+    "options": [
+      "TRUE",
+      "FALSE"
+    ],
+    "answer": "FALSE",
+    "explanation": "History as a process refers to independent historical events, not controlled by human will."
+  },
+  {
+    "question": "One central thing in history as a process is _____.",
+    "options": [
+      "Change",
+      "Ideas",
+      "Sources",
+      "Adaptation"
+    ],
+    "answer": "Change",
+    "explanation": "History as a process emphasizes change over time as its central feature."
+  },
+  {
+    "question": "The main necessities of life of human beings include the following EXCEPT",
+    "options": [
+      "Food",
+      "Money",
+      "Clothing",
+      "Shelter"
+    ],
+    "answer": "Money",
+    "explanation": "The basic needs are food, clothing, and shelter; money is a medium of exchange, not a necessity itself."
+  },
+  {
+    "question": "Who defined History as 'a continuous process of interaction between the historian and his facts and an unending dialogue between the present and the past'?",
+    "options": [
+      "Keany H.F",
+      "Sylvanus Morley",
+      "Bernal H.D",
+      "E.H. Carr"
+    ],
+    "answer": "E.H. Carr",
+    "explanation": "E.H. Carr in 'What is History?' emphasized history as a dialogue between past and present."
+  },
+  {
+    "question": "Histories as a process and as a study have a ______ relationship.",
+    "options": [
+      "Separate",
+      "Isolated",
+      "Dialectical",
+      "Diabolical"
+    ],
+    "answer": "Dialectical",
+    "explanation": "They are interrelated in a dialectical relationship: process creates study, study interprets process."
+  },
+  {
+    "question": "The method used by historians in the reconstruction of history is direct.",
+    "options": [
+      "TRUE",
+      "FALSE"
+    ],
+    "answer": "FALSE",
+    "explanation": "Historical reconstruction is indirect, relying on evidence, sources, and interpretation."
+  },
+  {
+    "question": "Sources of history are classified into how many broad types?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": "2",
+    "explanation": "They are broadly classified into Primary and Secondary sources."
+  },
+  {
+    "question": "Sources of history based on the closeness to the events described are further divided into how many parts?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": "2",
+    "explanation": "They are divided into Primary and Secondary sources."
+  }
+]
